@@ -1,1 +1,1 @@
-(Copyright of Sati Insights Consulting, 2020-202X) 
+Copyright of Sati Insights Consulting, 2020-202X
