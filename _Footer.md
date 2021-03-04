@@ -1,1 +1,1 @@
-(Copyright of Sati Insights Consulting, 2020-202X) ![sati logo](https://sarahscottzell.com/wp-content/uploads/2013/10/bodhi-leaf.png)
+(Copyright of Sati Insights Consulting, 2020-202X) 
