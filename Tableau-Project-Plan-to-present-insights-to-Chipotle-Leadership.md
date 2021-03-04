@@ -12,20 +12,20 @@
 1. Identify the least expensive region to purchase avocados.
 
 
-Objective
+## Objective
 
 Increasing revenue in Chipotle’s condiments division will help offset the $25 million food safety fine for foodborne illness outbreaks that sickened more than 1,100 people between 2015 and 2018.
 
 
 
 
-Discovery Phase
+## Discovery Phase
 
 My team analyzed 2015-2018 data from Haas Avocado Board’s website using bar graphs, scatter plots, heatmaps, and treemaps to identify trends, outliers, and patterns.
 
 
 
-Intended Audience:
+## Intended Audience:
 
 Chipotle Product Analysts, Whole Sale Buyers, and maybe an analyst from the Finance team for forecasting future guacamole budgets. 
 
