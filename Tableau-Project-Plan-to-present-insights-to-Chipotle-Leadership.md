@@ -1,4 +1,5 @@
-![Chipotle Logo](https://www.google.com/imgres?imgurl=https%3A%2F%2F1000logos.net%2Fwp-content%2Fuploads%2F2017%2F11%2FChipotle-Logo.png&imgrefurl=https%3A%2F%2F1000logos.net%2Fchipotle-logo%2F&tbnid=qrkruWjY9PIcKM&vet=12ahUKEwiC2sug2ZXvAhVQMd8KHZFqAMAQMygAegUIARDVAQ..i&docid=k1NxBWmkHbaXRM&w=1500&h=1100&q=chipotle%20logo&ved=2ahUKEwiC2sug2ZXvAhVQMd8KHZFqAMAQMygAegUIARDVAQ)
+![Chipotle Logo](https://1000logos.net/wp-content/uploads/2017/11/Chipotle-Logo.png)
+
 # Tableau Project Plan for presenting insights to Chipotle Leadership
 
 
