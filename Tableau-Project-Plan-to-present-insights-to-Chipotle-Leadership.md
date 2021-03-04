@@ -25,9 +25,9 @@ My team analyzed 2015-2018 data from Haas Avocado Board’s website using bar gr
 
 
 
-## Intended Audience
+## Decision Makers
 
-Chipotle Product Analysts, Whole Sale Buyers, and maybe an analyst from the Finance team for forecasting future guacamole budgets. 
+This presentation is to support decision-making by Chipotle's Product Analysts, Whole Sale Buyers, and analysts from the Finance team for forecasting ongoing budgets. 
 
 
 
