@@ -25,7 +25,7 @@ My team analyzed 2015-2018 data from Haas Avocado Board’s website using bar gr
 
 
 
-## Intended Audience:
+## Intended Audience
 
 Chipotle Product Analysts, Whole Sale Buyers, and maybe an analyst from the Finance team for forecasting future guacamole budgets. 
 
