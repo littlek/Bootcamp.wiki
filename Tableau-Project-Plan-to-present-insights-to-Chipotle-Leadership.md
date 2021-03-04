@@ -3,7 +3,7 @@
 # Tableau Project Plan for presenting insights to Chipotle Leadership
 
 
-***
+
 
 ## Define business questions to be answered from the data
 
