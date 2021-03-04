@@ -1,6 +1,6 @@
 ![Chipotle Logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-RrdDgPq21QSl18ybYFceQP7dSua4QVAkDg&usqp=CAU)
 
-# Tableau Project Plan for presenting insights to Chipotle Leadership
+
 
 
 
