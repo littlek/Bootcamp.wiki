@@ -5,7 +5,7 @@
 
 ## Decision Makers
 
-This presentation provides Chipotle's strategy team like Product Analysts, Whole Sale Buyers, and analysts from the Finance team insights for forecasting and financial planning. 
+This presentation provides Chipotle's strategic planning team like Product Analysts, Whole Sale Buyers, and analysts from the Finance team insights for forecasting and financial planning. 
 
 ## Goal
 
