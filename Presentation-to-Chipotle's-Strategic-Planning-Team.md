@@ -14,8 +14,8 @@ Increase Chipotle’s condiments revenue to help offset the $25 million food saf
 
 ## Business Strategy
 
-1. Isolate which region(s) to instruct store managers to increase the price of guacamole by %10 to increase gross profit.
-1. Identify which region(s) to have store managers decrease the price of guacamole by %10 to increase sales and drive customer adoption (as you know, once someone gets a taste of guacamole they want more).
+1. Isolate which region(s) to instruct store managers to increase the price of guacamole by .50-.75 cents to increase gross profit.
+1. Identify which region(s) to have store managers decrease the price of guacamole by .50-.75 to increase sales and drive customer adoption (as you know, once someone gets a taste of guacamole they want more).
 1. Identify the least expensive region to purchase avocados.
 
 
