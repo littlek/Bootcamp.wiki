@@ -3,6 +3,13 @@
 
 
 
+## Decision Makers
+
+This presentation provides Chipotle's strategy team like Product Analysts, Whole Sale Buyers, and analysts from the Finance team insights for forecasting and financial planning. 
+
+## Goal
+
+Increase Chipotle’s condiments revenue to help offset the $25 million food safety fine for foodborne illness outbreaks that sickened more than 1,100 people between 2015 and 2018.
 
 
 ## Business Strategy
@@ -12,22 +19,12 @@
 1. Identify the least expensive region to purchase avocados.
 
 
-## Objective
-
-Increasing revenue in Chipotle’s condiments division will help offset the $25 million food safety fine for foodborne illness outbreaks that sickened more than 1,100 people between 2015 and 2018.
-
-
-
 
 ## Discovery Phase
 
 My team analyzed 2015-2018 data from Haas Avocado Board’s website using bar graphs, scatter plots, heatmaps, and treemaps to identify trends, outliers, and patterns.
 
 
-
-## Decision Makers
-
-This presentation is to support decision-making by Chipotle's Product Analysts, Whole Sale Buyers, and analysts from the Finance team for forecasting ongoing budgets. 
 
 
 
